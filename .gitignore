@@ -1,0 +1,8 @@
+# Tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Muharrir sozlamalari
+.vscode/
+.idea/
